@@ -1,6 +1,6 @@
 {
-  "versionCode": 1,
-  "versionName": "0.1",
-  "apkUrl": "",
-  "releaseNotes": "İlk yayın."
-}
+  "versionCode": 3,
+  "versionName": "0.3",
+  "apkUrl": "https://github.com/Halilib07/CiftlikTakip-Releases/releases/download/v0.3/app-release.apk",
+  "releaseNotes": "Hızlı işlemler ekranı düzenlendi; hata düzeltmeleri ve iyileştirmeler."
+}\n
