@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "0.14",
-  "apkUrl": "https://github.com/Halilib07/CiftlikTakip-Releases/releases/download/v0.14/app-release.apk",
-  "releaseNotes": "Hayvan kaynağı ve gebelik seçenekleri zorunlu hale getirildi; ana ekran hayvan kartlarına filtre eklendi."
+  "versionCode": 15,
+  "versionName": "0.15",
+  "apkUrl": "https://github.com/Halilib07/CiftlikTakip-Releases/releases/download/v0.15/app-release.apk",
+  "releaseNotes": "Hayvan detay dosyası eklendi: ağırlık, yem tüketimi, saman/yem türü, maliyet, sağlık-aşı, üreme, süt ve satış kayıtları görüntülenir."
 }
