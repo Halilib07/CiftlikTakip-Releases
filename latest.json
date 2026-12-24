@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "0.11",
-  "apkUrl": "https://github.com/Halilib07/CiftlikTakip-Releases/releases/download/v0.11/app-release.apk",
-  "releaseNotes": "Room veritabanı ve eski hayvan kayıtlarının güvenli aktarımı eklendi."
+  "versionCode": 12,
+  "versionName": "0.12",
+  "apkUrl": "https://github.com/Halilib07/CiftlikTakip-Releases/releases/download/v0.12/app-release.apk",
+  "releaseNotes": "Gebe kalma tarihi ve otomatik tahmini doğum tarihi eklendi; Room veritabanı geliştirildi."
 }\n
