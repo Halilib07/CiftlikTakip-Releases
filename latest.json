@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "0.5",
-  "apkUrl": "https://github.com/Halilib07/CiftlikTakip-Releases/releases/download/v0.5/app-release.apk",
-  "releaseNotes": "Güncelleme kontrolü iyileştirildi; Ayarlar ekranına manuel kontrol eklendi; hata mesajları görünür hale getirildi."
+  "versionCode": 6,
+  "versionName": "0.6",
+  "apkUrl": "https://github.com/Halilib07/CiftlikTakip-Releases/releases/download/v0.6/app-release.apk",
+  "releaseNotes": "İndirme tamamlanınca Android kurulum ekranı otomatik açılır; sürüm kontrolü iyileştirildi."
 }\n
