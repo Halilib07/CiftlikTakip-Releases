@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "0.7",
-  "apkUrl": "https://github.com/Halilib07/CiftlikTakip-Releases/releases/download/v0.7/app-release.apk",
-  "releaseNotes": "İndirme tamamlanınca kurulum ekranı açılır; uygulama kapalıyken tamamlanan indirme de açılışta yakalanır."
+  "versionCode": 8,
+  "versionName": "0.8",
+  "apkUrl": "https://github.com/Halilib07/CiftlikTakip-Releases/releases/download/v0.8/app-release.apk",
+  "releaseNotes": "Dişi hayvan kayıtlarına gebelik durumu seçimi eklendi."
 }\n
